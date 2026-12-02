@@ -20,7 +20,7 @@ mkdir input work output
 git clone https://github.com/zamanianlab/Core_RNAseq-nf.git
 
 # run nextflow (QC, star) for Diro workflow
-export NXF_OPTS='-Xms1g -Xmx8g'
+#export NXF_OPTS='-Xms1g -Xmx8g'
 
 #if one file
 # nextflow run Core_RNAseq-nf/WB-pe.nf -w work -c Core_RNAseq-nf/chtc.config --dir $1\
@@ -36,7 +36,7 @@ export NXF_OPTS='-Xms1g -Xmx8g'
 
 
 # run nextflow (QC, star) for Aedes workflow
-#export NXF_OPTS='-Xms1g -Xmx8g'
+export NXF_OPTS='-Xms1g -Xmx8g'
 nextflow run Core_RNAseq-nf/Ae-pe.nf -w work -c Core_RNAseq-nf/chtc.config --dir $1 --rlen "150"\
 
 
